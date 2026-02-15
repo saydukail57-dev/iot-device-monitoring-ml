@@ -16,10 +16,9 @@ This project simulates IoT device sensor data (temperature and vibration) and us
 - Scikit-learn
 
 ## Project Structure
-
-simulator.py-Generates simulated sensor data
- ml_model.py-Trains ML model for failure prediction
-main.py-Runs simulator + ML prediction
-requirements.txt-Python dependencies
- README.md-Project documentation
+simulator.py → Generates simulated sensor data  
+ml_model.py → Trains ML model for failure prediction  
+main.py → Runs simulator and ML prediction  
+requirements.txt → Python dependencies  
+README.md → Project documentation
 
